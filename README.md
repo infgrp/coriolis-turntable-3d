@@ -18,6 +18,11 @@
 - ②: 시간 막대를 끌어 한 순간을 본다. 스페이스로 재생·멈춤.
 - ③: 출발 위도·방향·속력을 고르고 "발사". "다섯 위도에서 한꺼번에"로 위도에 따른 차이를 본다.
 
+## 보기 전환
+
+- 기본은 **사실적으로 보기**다. 과학실 탁자 위의 실험처럼 나무 탁자·타일 바닥(사진 재질), 연필 눈금을 그은 종이, 금속 받침과 쇠구슬(환경 반사), 번진 잉크 자국, 그림자를 그린다. 지구는 지형 요철·바다 반짝임·구름층·대기 테두리·별 배경을 더한다.
+- 오른쪽 위 "단순하게 보기"를 누르면(주소 `?look=flat`) 사진 재질과 그림자를 끈 단순한 그림으로 본다. 내용과 계산은 두 보기에서 같다.
+
 ## 모형의 가정
 
 - 구슬과 원판 사이의 마찰이 없다고 본다. 구슬은 관성계에서 등속 직선 운동을 하고, 잉크 자국은 그 직선을 원판이 돈 각만큼 되돌린 곡선이다. 실제 실험에서는 마찰과 구슬의 회전 때문에 이보다 덜 휜다.
@@ -39,4 +44,8 @@ py -3.12 D:\python_projects\_labkit\mklab.py D:\python_projects\coriolis-turntab
 ## 출처
 
 - 지구 텍스처 `textures/4k_earth_daymap.jpg`: Solar System Scope (CC BY 4.0), https://www.solarsystemscope.com/textures/
+- 지구 요철·바다 마스크·구름 `2k_earth_normal.jpg`, `2k_earth_specular.png`, `2k_earth_clouds.jpg`(4k 를 줄임), 별 배경 `4k_stars_milky_way.jpg`(8k 를 줄임): Solar System Scope (CC BY 4.0)
+- 나무 탁자 `wood_table_001_diff_1k.jpg`, `wood_table_001_nor_gl_1k.jpg`: Poly Haven "Wood Table 001" (CC0), https://polyhaven.com/a/wood_table_001
+- 바닥 타일 `terrazzo_tiles_diff_1k.jpg`(다시 압축, 화면에서는 두 색 타일로 칠해 씀): Poly Haven "Terrazzo Tiles" (CC0), https://polyhaven.com/a/terrazzo_tiles
+- 환경 반사 `small_empty_room_1_1k.hdr`: Poly Haven "Small Empty Room 1" (CC0), https://polyhaven.com/a/small_empty_room_1
 - Babylon.js 9 (Apache-2.0), Noto Sans KR (OFL)
